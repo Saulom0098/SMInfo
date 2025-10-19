@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saulo Moraes — Analista de Requisitos</title>
+  <style>
+    :root {
+      --brand: #0a66c2;
+      --text: #1f2937; /* gray-800 */
+      --muted: #6b7280; /* gray-500 */
+      --line: #e5e7eb; /* gray-200 */
+      --chip: #eef5ff;
+    }
+
+    @page {
+      size: A4;
+      margin: 18mm;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      color: var(--text);
+      background: #f7f8fb;
+      font: 12.25pt/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+    }
+
+    .resume {
+      max-width: 920px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 32px 36px;
+      box-shadow: 0 8px 30px rgba(16,24,40,.06);
+    }
+
+    header.header {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+
+    .name {
+      font-size: 26pt;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .role {
+      color: var(--brand);
+      font-weight: 700;
+      font-size: 12.5pt;
+      margin-top: -6px;
+    }
+
+    .contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      margin-top: 8px;
+    }
+
+    .contact {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 10.5pt;
+    }
+
+    .contact b {
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .section {
+      margin: 18px 0 8px;
+    }
+
+    .section-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--brand);
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      font-weight: 800;
+      font-size: 10pt;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 22px;
+      height: 2.5px;
+      background: var(--brand);
+      border-radius: 2px;
+    }
+
+    .paragraph {
+      margin-top: 8px;
+      color: var(--text);
+    }
+
+    .muted { color: var(--muted); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 28px;
+    }
+
+    .list {
+      margin: 8px 0 0 0;
+      padding-left: 18px;
+    }
+
+    .list li { margin: 4px 0; }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .tag {
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--chip);
+      color: #0b4a8c;
+      border: 1px solid #d8e7ff;
+      font-size: 10.5pt;
+      font-weight: 600;
+    }
+
+    .item { margin-top: 12px; }
+
+    .item-headline {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 11.5pt;
+    }
+
+    .item-meta { color: var(--muted); font-size: 10.75pt; }
+
+    .bullets { margin: 6px 0 0 0; padding-left: 18px; }
+    .bullets li { margin: 4px 0; }
+
+    hr.sep {
+      border: none;
+      border-top: 1px solid var(--line);
+      margin: 12px 0 6px;
+    }
+
+    @media (max-width: 720px) {
+      .resume { padding: 22px 18px; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .name { font-size: 22pt; }
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .resume { border: none; border-radius: 0; box-shadow: none; padding: 0; max-width: unset; }
+      .contact { border-color: #ddd; background: #fff; }
+      .tag { background: #eef3ff; border-color: #dfe8ff; color: #133e7e; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="resume" aria-label="Currículo de Saulo Moraes, Analista de Requisitos">
+    <header class="header">
+      <div class="name">Saulo Moraes</div>
+      <div class="role">Analista de Requisitos | Tecnologia da Informação</div>
+      <div class="contacts">
+        <span class="contact" title="Localização"><b>📍</b> São Luís – MA</span>
+        <a class="contact" href="tel:+5598984476541" title="Telefone"><b>📞</b> (98) 98447-6541</a>
+        <a class="contact" href="mailto:devwebsg@gmail.com" title="E-mail"><b>✉️</b> devwebsg@gmail.com</a>
+        <a class="contact" href="https://github.com/Saulom0098" title="GitHub"><b></b> github.com/Saulom0098</a>
+      </div>
+    </header>
+
+    <!-- Objetivo -->
+    <section class="section" id="objetivo">
+      <div class="section-title">Objetivo</div>
+      <p class="paragraph">
+        Atuar como Analista de Requisitos, utilizando minha experiência técnica e de gestão para levantar, documentar e validar requisitos de sistemas, garantindo soluções eficazes e alinhadas às necessidades do cliente.
+      </p>
+    </section>
+
+    <!-- Resumo Profissional -->
+    <section class="section" id="resumo">
+      <div class="section-title">Resumo Profissional</div>
+      <p class="paragraph">
+        Profissional de TI com experiência sólida em análise e documentação de sistemas, desenvolvimento web e gestão de projetos. Atuei como Product Owner e Analista no projeto <b>Gestão CD</b>, conduzindo discovery, levantamento de requisitos, documentação detalhada e capacitação de desenvolvedores. Forte domínio em metodologias ágeis (Scrum, Kanban, XP), modelagem <b>UML</b>, uso de <b>Jira</b>, <b>SAP</b> e integração de sistemas. Experiência com ferramentas de desenvolvimento (React, Angular, Vue.js, Node.js) e bancos de dados (PostgreSQL, MySQL, Oracle). Atualmente cursando o 6º período de ADS, unindo conhecimento técnico e visão de negócio para traduzir necessidades do cliente em soluções de valor.
+      </p>
+    </section>
+
+    <!-- Competências Técnicas -->
+    <section class="section" id="competencias">
+      <div class="section-title">Competências Técnicas</div>
+
+      <div class="grid-2">
+        <div>
+          <ul class="list">
+            <li>Levantamento, priorização e documentação de requisitos (funcionais e não funcionais)</li>
+            <li>Modelagem <b>UML</b> (casos de uso, classes, sequência) e <b>BPMN</b></li>
+            <li>Especificação funcional, user stories, critérios de aceitação (BDD)</li>
+            <li>Gestão de backlog, roadmaps e facilitação de ritos ágeis (Scrum/Kanban/XP)</li>
+          </ul>
+        </div>
+        <div>
+          <ul class="list">
+            <li>Ferramentas: <b>Jira</b>, Confluence, Miro, Figma, Postman, <b>SAP</b></li>
+            <li>Integração de APIs e banco de dados</li>
+            <li>SQL: MySQL, PostgreSQL (PL/pgSQL), Oracle</li>
+            <li>Front-end: React, Angular, Vue.js | Noções de DevOps (Docker, AWS, Azure)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tags" aria-label="Pontos fortes">
+        <span class="tag">Discovery e alinhamento com stakeholders</span>
+        <span class="tag">Documentação clara e versionada</span>
+        <span class="tag">Mapeamento de processos</span>
+        <span class="tag">Validação e homologação</span>
+        <span class="tag">Comunicação técnica</span>
+      </div>
+    </section>
+
+    <!-- Experiência -->
+    <section class="section" id="experiencia">
+      <div class="section-title">Experiências Relevantes</div>
+
+      <div class="item">
+        <div class="item-headline">
+          <div class="item-title">Pulse Tecnologia — Desenvolvedor Front‑end / Líder de Projeto</div>
+          <div class="item-meta">São Luís – MA</div>
+        </div>
+        <ul class="bullets">
+          <li>Integração de APIs e bancos de dados em aplicações <b>React</b> e <b>Angular</b>.</li>
+          <li>Liderança técnica, planejamento e acompanhamento de entregas com métricas ágeis.</li>
+          <li>Colaboração com áreas de negócio para validação de escopo e requisitos.</li>
+        </ul>
+      </div>
+
+      <hr class="sep" />
+
+      <div class="item">
+        <div class="item-headline">
+          <div class="item-title">Projeto Gestão CD — Jovem Tech (Product Owner / Analista)</div>
+          <div class="item-meta">2022</div>
+        </div>
+        <ul class="bullets">
+          <li>Condução do <b>discovery</b> completo: entrevistas, AS‑IS/TO‑BE, mapeamento de processos.</li>
+          <li>Levantamento e documentação de requisitos funcionais e não funcionais (UML/BPMN).</li>
+          <li>Criação de histórias de usuário, critérios de aceitação e protótipos funcionais.</li>
+          <li>Capacitação de desenvolvedores e acompanhamento de sprint reviews/homologações.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section class="section" id="formacao">
+      <div class="section-title">Formação Acadêmica</div>
+      <div class="item">
+        <div class="item-headline">
+          <div class="item-title">Análise e Desenvolvimento de Sistemas — Senac Informática (Nutec)</div>
+          <div class="item-meta">2022 — 2025 (cursando, 6º período)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cursos -->
+    <section class="section" id="cursos">
+      <div class="section-title">Cursos Complementares</div>
+      <ul class="bullets">
+        <li>Modelagem de Soluções (UML) — Alura</li>
+        <li>Gestão de Aplicações SAP — Alura</li>
+        <li>Metodologias Ágeis (Scrum, Kanban, XP) — Alura</li>
+        <li>PostgreSQL (PL/pgSQL) — Alura</li>
+        <li>Desenvolvimento Front‑end (Angular, React, Vue.js) — Alura</li>
+        <li>Excel Avançado — Senac</li>
+        <li>Docker e Git — Alura</li>
+      </ul>
+    </section>
+
+    <!-- Idiomas -->
+    <section class="section" id="idiomas">
+      <div class="section-title">Idiomas</div>
+      <ul class="bullets">
+        <li>Inglês técnico avançado (leitura e escrita)</li>
+        <li>Conversação intermediária</li>
+      </ul>
+    </section>
+
+  </main>
+</body>
+</html>
